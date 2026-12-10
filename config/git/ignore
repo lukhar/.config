@@ -19,3 +19,5 @@ __pycache__/
 
 # never commit these anywhere, in any repo
 *.secret
+
+**/.claude/settings.local.json
